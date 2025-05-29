@@ -27,13 +27,12 @@ El equipo se organizó el **27 de mayo de 2025**, conformado por 5 integrantes. 
 
 #### 👤 Tomás Agustín Huespe
 > ✅ Activé la Wiki y documenté la planificación inicial en esta página.  
-> 🧠 Mañana ayudaré a organizar las issues y etiquetas del tablero Kanban.  
-> ⚠️ Me falta entender bien cómo asignar milestones, lo revisaré hoy.
+> 🧠 Mañana ayudaré a organizar las issues del milestone (Sprint 0) y etiquetas del tablero Kanban.  
+> ⚠️ Configurar permisos de la organización, lo revisaré hoy.
 
 #### 👤 Milton René Argüello
-> ✅ Armé el tablero de proyecto tipo Kanban con columnas: *Backlog*, *En Progreso*, *En Revisión*, *Finalizado*.  
+> ✅ Armé el tablero de proyecto tipo Kanban con columnas: *Backlog*, *En Progreso*, *En Revisión*, *Finalizado*..  
 > 🧠 Voy a vincular issues al tablero y crear etiquetas personalizadas.  
-> ⚠️ Tuve dudas con la automatización de tarjetas, lo veré en el foro de GitHub.
 
 #### 👤 Gonzalo Nicolás Quiroga
 > ✅ Escribí un primer borrador del README con la descripción del objetivo del proyecto.  
