@@ -13,7 +13,7 @@ El equipo fue conformado el 27 de mayo de 2025, con un total de cinco integrante
 | Creación de ramas personales (feature/nombre)                | Todo el equipo                   | ✅ Completado |
 | Creación del Project Board Kanban                            | Lanfranco Darel Caballero        | ✅ Completado |
 | Primer README con descripción inicial del proyecto           | Todo el equipo                   | ✅ Completado |
-| Activación de la Wiki y creación de esta página              | Sofía Gómez                      | ✅ Completado |
+| Activación de la Wiki y creación de esta página              | Tomás Agustín Huespe             | ✅ Completado |
 ---
 
 ## ☀️ Daily Stand-up
