@@ -2,7 +2,7 @@
 
 ### 🔹 Organización del equipo
 
-El equipo se organizó el **27 de mayo de 2025**, conformado por 5 integrantes. Se acordó utilizar GitHub como plataforma principal de gestión y versionado del código. También se definió un canal de comunicación en Discord y se planea usar una plataforma como Teams o Google meet para la comunicación con el equipo de desarrollo.
+El equipo fue conformado el 27 de mayo de 2025, con un total de cinco integrantes. Se estableció GitHub como la plataforma principal para el control de versiones y gestión del proyecto. Para la comunicación interna se habilitó un canal en Discord, y se acordó utilizar herramientas como Microsoft Teams o Google Meet para reuniones virtuales con el equipo de desarrollo.
 
 ### 🔹 Distribución de tareas iniciales
 
