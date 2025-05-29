@@ -6,15 +6,14 @@ El equipo se organizó el **27 de mayo de 2025**, conformado por 5 integrantes. 
 
 ### 🔹 Distribución de tareas iniciales
 
-| Tarea                                                        | Responsable       | Estado        |
-|--------------------------------------------------------------|-------------------|---------------|
-| Creación del repositorio en GitHub                           | Juan Pérez        | ✅ Completado |
-| Invitación de los miembros al repo                           | Juan Pérez        | ✅ Completado |
-| Activación de la Wiki y creación de esta página              | Sofía Gómez       | ✅ Completado |
-| Creación del Project Board Kanban                            | Martín López      | ✅ Completado |
-| Primer README con descripción inicial del proyecto           | Camila Rodríguez  | ✅ Completado |
-| Creación de ramas personales (feature/nombre)                | Todo el equipo    | ✅ Completado |
-
+| Tarea                                                        | Responsable                      | Estado        |
+|--------------------------------------------------------------|----------------------------------|---------------|
+| Creación del repositorio en GitHub                           | Lanfranco Darel Caballero        | ✅ Completado |
+| Invitación de los miembros al repo                           | Lanfranco Darel Caballero        | ✅ Completado |
+| Creación de ramas personales (feature/nombre)                | Todo el equipo                   | ✅ Completado |
+| Creación del Project Board Kanban                            | Lanfranco Darel Caballero        | ✅ Completado |
+| Primer README con descripción inicial del proyecto           | Todo el equipo                   | ✅ Completado |
+| Activación de la Wiki y creación de esta página              | Sofía Gómez                      | ✅ Completado |
 ---
 
 ## ☀️ Daily Stand-up
