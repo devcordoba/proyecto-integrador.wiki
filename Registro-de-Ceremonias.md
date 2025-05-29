@@ -36,12 +36,11 @@ El equipo fue conformado el 27 de mayo de 2025, con un total de cinco integrante
 
 #### 👤 Gonzalo Nicolás Quiroga
 > ✅ Escribí un primer borrador del README con la descripción del objetivo del proyecto.  
-> 🧠 Mañana empiezo con el modelo de datos preliminar y entidades principales.  
-> ⚠️ Ningún problema técnico, pero aún no coordinamos horario fijo para las dailies.
+> ✅ Revisión preliminar de requerimientos funcionales del cliente
 
 #### 👤 Ángel Nicolás Rivero
-> ✅ Escribí un primer borrador del README con la descripción del objetivo del proyecto.  
-> 🧠 Mañana empiezo con el modelo de datos preliminar y entidades principales.  
+> ✅ Escribí conceptos de Git y GitHub básicos en el README.  
+> 🧠 Mañana empiezo con la selección del stack tecnológico y herramientas.  
 > ⚠️ Ningún problema técnico, pero aún no coordinamos horario fijo para las dailies.
 
 
