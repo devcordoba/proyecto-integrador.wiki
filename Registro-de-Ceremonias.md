@@ -21,9 +21,9 @@ El equipo se organizó el **27 de mayo de 2025**, conformado por 5 integrantes. 
 
 ### 📅 27/05/2025
 
-#### 👤 Juan Pérez
-> ✅ Hoy creé el repositorio principal del grupo y agregué a los miembros como colaboradores.  
-> 🧠 Mañana voy a trabajar en la estructura básica de carpetas del backend con Laravel.  
+#### 👤 Lanfranco Darel Caballero
+> ✅ Hoy creé el repositorio principal del grupo y agregué a los miembros como colaboradores para nuestro proyecto.  
+> 🧠 Mañana voy a trabajar en en la creación del tablero kanban y crear las ramas principales del proyecto.  
 > ⚠️ Sin bloqueos por el momento.
 
 #### 👤 Sofía Gómez  
