@@ -21,18 +21,18 @@ El equipo se organizó el **27 de mayo de 2025**, conformado por 5 integrantes. 
 ### 📅 27/05/2025
 
 #### 👤 Lanfranco Darel Caballero
-> ✅ Hoy creé el repositorio principal del grupo y agregué a los miembros como colaboradores para nuestro proyecto.  
-> 🧠 Mañana voy a trabajar en en la creación del tablero kanban y crear las ramas principales del proyecto.  
+> ✅ Creé el repositorio principal del grupo y agregué a los integrantes como colaboradores.
+> 🧠 Próximo paso: configurar el tablero Kanban y definir las ramas base del proyecto.
 > ⚠️ Sin bloqueos por el momento.
 
 #### 👤 Tomás Agustín Huespe
 > ✅ Activé la Wiki y documenté la planificación inicial en esta página.  
-> 🧠 Mañana ayudaré a organizar las issues del milestone (Sprint 0) y etiquetas del tablero Kanban.  
-> ⚠️ Configurar permisos de la organización, lo revisaré hoy.
+> 🧠 Próximo paso: organizar las issues del Sprint 0 y asignar etiquetas al tablero Kanban.  
+> ⚠️ Pendiente: revisión de permisos de la organización.
 
 #### 👤 Milton René Argüello
-> ✅ Armé el tablero de proyecto tipo Kanban con columnas: *Backlog*, *En Progreso*, *En Revisión*, *Finalizado*..  
-> 🧠 Voy a vincular issues al tablero y crear etiquetas personalizadas.  
+> ✅ Configuré el tablero Kanban con columnas: Backlog, En Progreso, En Revisión, Finalizado.
+> 🧠 Vincularé issues al tablero y definiré etiquetas personalizadas.
 
 #### 👤 Gonzalo Nicolás Quiroga
 > ✅ Escribí un primer borrador del README con la descripción del objetivo del proyecto.  
