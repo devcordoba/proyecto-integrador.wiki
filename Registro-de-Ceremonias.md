@@ -21,6 +21,7 @@ El equipo fue conformado el 27 de mayo de 2025, con un total de cinco integrante
 ### 📅 27/05/2025
 
 #### 👤 Lanfranco Darel Caballero
+
 > ✅ Creé el repositorio principal del grupo y agregué a los integrantes como colaboradores.
 > 🧠 Próximo paso: configurar el tablero Kanban y definir las ramas base del proyecto.
 > ⚠️ Sin bloqueos por el momento.
