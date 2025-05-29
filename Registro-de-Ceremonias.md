@@ -25,18 +25,24 @@ El equipo se organizó el **27 de mayo de 2025**, conformado por 5 integrantes. 
 > 🧠 Mañana voy a trabajar en en la creación del tablero kanban y crear las ramas principales del proyecto.  
 > ⚠️ Sin bloqueos por el momento.
 
-#### 👤 Sofía Gómez  
+#### 👤 Tomás Agustín Huespe
 > ✅ Activé la Wiki y documenté la planificación inicial en esta página.  
 > 🧠 Mañana ayudaré a organizar las issues y etiquetas del tablero Kanban.  
 > ⚠️ Me falta entender bien cómo asignar milestones, lo revisaré hoy.
 
-#### 👤 Martín López  
+#### 👤 Milton René Argüello
 > ✅ Armé el tablero de proyecto tipo Kanban con columnas: *Backlog*, *En Progreso*, *En Revisión*, *Finalizado*.  
 > 🧠 Voy a vincular issues al tablero y crear etiquetas personalizadas.  
 > ⚠️ Tuve dudas con la automatización de tarjetas, lo veré en el foro de GitHub.
 
-#### 👤 Camila Rodríguez  
+#### 👤 Gonzalo Nicolás Quiroga
 > ✅ Escribí un primer borrador del README con la descripción del objetivo del proyecto.  
 > 🧠 Mañana empiezo con el modelo de datos preliminar y entidades principales.  
 > ⚠️ Ningún problema técnico, pero aún no coordinamos horario fijo para las dailies.
+
+#### 👤 Ángel Nicolás Rivero
+> ✅ Escribí un primer borrador del README con la descripción del objetivo del proyecto.  
+> 🧠 Mañana empiezo con el modelo de datos preliminar y entidades principales.  
+> ⚠️ Ningún problema técnico, pero aún no coordinamos horario fijo para las dailies.
+
 
